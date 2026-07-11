@@ -1,0 +1,543 @@
+*{
+    margin :0;
+    padding:0;
+    box-sizing: border-box;
+}
+html,body{
+    width: 100%;
+    height:100%;
+    background-color: rgb(247, 248, 250);
+}
+main{
+    height:100%;
+    width:100%;
+    overflow-X: hidden;
+}
+.ma{
+    height:100%;
+    width:100%;
+}
+@font-face {
+    font-family: btn;
+    src: url(./Roboto-VariableFont_wdth_wght.ttf);
+}
+.nav{
+    width:100%;
+    height:10%;
+    background-color: rgb(255, 255, 255);
+    display:flex;
+    padding:25px;
+    justify-content: end;
+    align-items: center;
+    border-bottom:0.5px solid rgba(128, 128, 128, 0.643);
+    gap:15px;
+}
+.user{
+    font-family:btn;
+    font-size:16px;
+    padding-right:15px;
+    border-right:1px solid rgba(128, 128, 128, 0.5);
+}
+
+.nav button{
+    padding:10px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    border:none;
+}
+
+.sidebar{
+    position:fixed;
+    display:flex;
+    flex-direction: column;
+    gap:20px;
+    width:17%;
+    height:100%;
+    padding:10px;
+    background-color: #fff;
+    border-right:0.5px solid rgba(128, 128, 128, 0.628);
+}
+.side button{
+    width:90%;
+    background-color: #fff;
+    padding:10px 25px 10px 10px;
+    border-radius:5px;
+    display: flex;
+    gap:20px;
+    font-size: 18px;
+    font-family: btn;
+    border:none;
+    cursor: pointer;
+    
+}
+.buton{
+    margin-top:30px;
+    height:100px;
+}
+.side button:hover{
+    background-color: rgb(219, 235, 255);
+    color:rgb(17, 59, 198);
+    transition : all 0.3s
+
+}
+.side{
+     display:flex;
+    flex-direction: column;
+    gap:20px;
+    width:100%;
+    height:90%;
+    padding:10px;
+    background-color: rgb(255, 255, 255);
+}
+.side h1{
+    font-family:btn;
+    font-size:24px;
+}
+.side h5{
+    font-family:btn;
+    font-size:14px;
+    color:grey;
+    font-weight:450;    
+
+}
+.add{
+    width:85%;
+    height:6%;
+    background-color: #000000;
+    color:white;
+    padding:10px 25px;
+    border-radius:10px;
+    border:none;
+    font-family:btn;
+    cursor:pointer;
+    margin-left:15px;
+}
+#dashboard{
+    color:rgb(0, 0, 0);
+    height:100%;
+    width:100%;
+    margin-left:16%;
+    display: flex;
+    flex-direction: column;
+    padding:20px;
+    background-color: rgb(247, 248, 250);
+
+}
+.head{
+    font-family:btn;
+    display:flex;
+    gap:10px;
+    margin-left:20px;
+}
+#dashboard h4{
+    font-family: btn;
+    color:rgb(0, 0, 0);
+    font-size: 15px;
+    font-weight: 500;
+    margin-left:20px;
+    
+}
+.cards{
+    display: flex;
+    margin:20px;
+    height:25%;
+    width:80%;
+    margin-left:20px;
+    justify-content: space-evenly;
+    gap:20px;
+}
+.card{
+    height:100%;
+    width:100%;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;;
+    padding:20px;
+    border:0.5px grey;
+    color:black;
+    box-shadow: 0 8px 35px rgba(0, 0, 0, 0.1);
+} 
+.card p{
+    margin-top:20px;
+    font-family:btn;
+    color:grey ; 
+}
+.card h1{
+    font-family: btn;
+    font-size:30px;
+}
+.card .increase{
+    height:40px;
+    width:40px;
+    background-color: rgb(220, 252, 231);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 7px;
+    color:rgb(22, 102, 53);
+}
+
+.card .decrease{
+    height:40px;
+    width:40px;
+    background-color: rgb(255, 227, 227);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 7px;
+    color:rgb(166, 27, 27);
+}
+.card .t-icon{
+    height:40px;
+    width:40px;
+    background-color: rgb(237, 233, 254);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 7px;
+    color:rgb(124, 58, 237);
+    font-size:20px;
+}
+.card .bank{
+    height:40px;
+    width:40px;
+    background-color: rgb(219, 234, 254);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 7px;
+    color:rgb(37, 99, 235);
+}
+.mid{
+    height:45%;
+    width:100%;
+    display:flex;
+    gap:10px;
+    margin-bottom:15px;
+}
+.cash-flow{
+    font-family:btn;
+    height:100%;
+    width:55%;
+    background-color: rgb(255, 255, 255);
+    border-radius:10px;
+    margin-left:20px;
+    padding:10px;
+    box-shadow: 0 8px 35px rgba(0, 0, 0, 0.1);
+    display:flex;
+    flex-direction: column;
+}
+.chart-container{
+    position:relative;
+    width:100%;
+    height:100%;
+    padding:10px;
+}
+.prefrence{
+    width:24%;
+    height:80%;
+    background-color: rgb(255, 255, 255);
+    border-radius:10px;
+    padding:20px;
+    box-shadow: 0 8px 35px rgba(0, 0, 0, 0.1);
+    font-family: btn;
+    font-size:15px;
+}
+.theme{
+    display:flex;
+    align-items: center;
+    gap:150px;
+}
+.dark{
+    margin:20px 0px;
+    font-size:18px;
+}
+.toggle{
+    width:50px;
+    height:23px;
+    background-color: brown;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    padding:2px;
+    cursor:pointer;
+    transition: background-color 0.3s;
+
+}
+.toggle.active{
+    background-color: rgb(34, 139, 58);
+    justify-content: flex-end;
+}
+
+.cir{
+    width:22px;
+    height:22px;
+    background-color: aqua;
+    border-radius: 50%;
+    transition: all 0.3s;
+}
+.trans{
+    height:40%
+}
+.transaction{
+    min-height:90%;
+    width:55%;
+    background-color: #ffffff;
+    margin-left:2%;
+    border-radius: 10px;
+    padding:15px;
+    display: flex;
+    flex-direction: column;
+}
+.transaction .search{
+    height:35px;
+    width: 250px;
+    background-color: #ffff;
+    border-radius: 5px;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    gap:5px;
+    box-shadow: 0 8px 35px rgba(0, 0, 0, 0.1);
+
+
+}
+.transaction input{
+    padding:8px 10px;  
+    border:none; 
+    outline:none;
+    background-color: transparent;
+    
+}
+.ft-ma{
+    display: flex;
+    gap:50px;
+    margin-top:15px;
+}
+.transaction h1{
+    font-family: btn;
+}
+.transaction select{
+   padding:8px;
+   padding-right:150px;
+   border-radius:5px;
+   outline:none
+}
+table{
+    width:100%;
+    border-collapse: collapse;
+}
+th{
+    padding:12px 15px;
+    text-align:left;    
+
+
+font-family: btn;
+font-size:13px;
+color:rgb(100, 99, 99);
+font-weight:500;
+
+}
+tr{
+    border-bottom:0.5px solid #868686;
+}
+td{
+   padding:12px 15px;
+    text-align:left;    
+font-family: btn;
+font-size:15px;
+color:rgb(0, 0, 0);
+font-weight:500; 
+}
+.amt-income{
+    color:rgb(22, 163, 74);
+    font-weight:600;
+}
+.amt-expense{
+    color:rgb(220, 38, 38);
+    font-weight:600;
+}
+.delete-btn{
+    cursor:pointer;
+    color:rgb(166, 27, 27);
+    font-size:18px;
+}
+.delete-btn:hover{
+    color:rgb(120, 10, 10);
+}
+
+
+
+/* Setting Page */
+.settings-view {
+    height:80%;
+    width: 80%;
+    padding:20px;
+    background-color: rgb(247, 248, 250);
+    display:none;
+    flex-direction: column;
+    position: absolute;
+    top:10%;
+    left:20%;
+    font-family: btn;
+}
+
+
+#set-head h3{
+    color:rgb(66, 61, 61);
+    font-weight:400;
+    font-size:15px;
+}
+
+.user-detail{
+    width:65%;
+    height:50%;
+    background-color: rgb(255, 255, 255);
+    display:flex ;
+    flex-direction: column;
+    padding:20px;
+    border-radius:10px;
+    margin-top:20px;
+    border:1px solid grey;
+
+}
+
+
+.inp{
+    display: flex;
+    flex-direction: column;
+    
+    width:400px;
+    gap:10px;
+    margin-top:20px;
+}
+.inp input{
+    padding:10px 100px 10px 3px;
+    border-radius: 5px;
+}
+.inp select{
+    padding:10px 100px 10px 3px;
+    border-radius:5px;
+}
+.save{
+    width:fit-content;
+    padding:10px 20px;
+    border-radius:5px;
+    outline:none;
+    border:none;
+    background-color: #000000;
+    color:white;
+    font-weight:510;
+    margin:50px 10px;
+    cursor:pointer;
+}
+.save:hover{
+    background-color: #252323;
+}
+.set-form{
+    display:flex;
+    gap:15px;
+}
+
+/* Add Transaction  */
+
+.add-transaction{
+    height:60%;
+    width:25%;
+    background-color: #e7dede;
+    position: absolute;
+    right:35%;
+    bottom:20%;
+    padding:20px;
+    display: none;
+    flex-direction: column;
+    gap:10px;
+    border-radius: 10px;
+    font-family: btn;
+}
+.close{
+    position: absolute;
+    right:10%;
+    top:5%;
+    font-family: btn;
+    cursor:pointer;
+}
+.add-transaction input,
+.add-transaction select{
+    padding:9px 20px;
+    border-radius: 10px;
+    outline:none;
+    border:none;
+}
+.mid-amt{
+    display: flex;
+}
+.mid-transac{
+    display: flex;
+    height: 10%;
+    width:100%;
+    flex-direction: column;
+    gap:5px;
+
+}
+.mid-transac input{
+    width:90%;
+    height:50%;
+    padding:15px 20px;
+    border-radius:5px;
+}
+.savet{
+    padding:10px 20px;
+    border-radius: 10px;
+    background-color: #000000;
+    color:white;
+    outline:none;
+    margin-top:10px;
+    cursor:pointer;
+}
+.reset{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 20%;
+    border-radius: 5px;
+    width:100%;
+    background-color: rgba(201, 67, 67, 0.919);
+    color:white;
+    cursor:pointer;
+}
+
+/* Dark Mode */
+.dark-mode{
+    background-color: rgb(24, 24, 27);
+}
+.dark-mode .sidebar,
+.dark-mode .side,
+.dark-mode .nav,
+.dark-mode .card,
+.dark-mode .cash-flow,
+.dark-mode .prefrence,
+.dark-mode .transaction,
+.dark-mode .transaction .search,
+.dark-mode #dashboard,
+.dark-mode .settings-view,
+.dark-mode .user-detail,
+.dark-mode .add-transaction{
+    background-color: rgb(38, 38, 42);
+    color:rgb(230, 230, 230);
+}
+.dark-mode .side button{
+    background-color: rgb(38, 38, 42);
+    color:rgb(230, 230, 230);
+}
+.dark-mode th{
+    color:rgb(180, 180, 180);
+}
+.dark-mode td{
+    color:rgb(230, 230, 230);
+}
+.dark-mode .side h5,
+.dark-mode #dashboard h4{
+    color:rgb(160, 160, 160);
+}
